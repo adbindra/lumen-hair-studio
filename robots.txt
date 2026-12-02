@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adbindra.github.io/lumen-hair-studio/sitemap.xml
